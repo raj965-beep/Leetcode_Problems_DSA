@@ -8,12 +8,12 @@ class NumArray
     {
         this.n = nums.length;
         this.nums = nums.clone();
-        bit = new int [n + 1];
+        bit = new int [n + 1]; // {0,0,0,0,0,0,0,0,0}
 
         // Fenwik Tree
         for (int i = 0; i < n; i++)
         {
-            fw (i+1, nums[i]);
+            fw (i+1, nums[i]); // fw(1,3)
         }
     }
 
