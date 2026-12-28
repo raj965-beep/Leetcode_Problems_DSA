@@ -33,7 +33,7 @@ class NumArray
         fw(index+1 , diff);
     }
 
-    public int gs (int index)
+    public int getSum (int index)
     {
         int sum = 0;
         while (index > 0)
@@ -46,7 +46,7 @@ class NumArray
     
     public int sumRange(int left, int right) 
     {
-        return gs(right + 1) - gs(left);
+        return getSum(right + 1) - getSum(left);
     }
 }
 
